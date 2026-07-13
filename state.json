@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "detail_level": {
+      "brief": 1
+    }
+  },
+  "runs": [
+    {
+      "run_id": "29240490013",
+      "timestamp": "2026-07-13T09:49:11.129Z",
+      "assignments": {
+        "detail_level": "brief"
+      }
+    }
+  ]
+}
