@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "prompt_style": {
+      "concise": 1
+    }
+  },
+  "runs": [
+    {
+      "run_id": "29255383841",
+      "timestamp": "2026-07-13T13:50:48.418Z",
+      "assignments": {
+        "prompt_style": "concise"
+      }
+    }
+  ]
+}
