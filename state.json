@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "tone_variant": {
+      "neutral": 1
+    }
+  },
+  "runs": [
+    {
+      "run_id": "29263587926",
+      "timestamp": "2026-07-13T15:46:34.804Z",
+      "assignments": {
+        "tone_variant": "neutral"
+      }
+    }
+  ]
+}
