@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "sub_agent_strategy": {
+      "sub_agents": 1
+    }
+  },
+  "runs": [
+    {
+      "run_id": "29260907185",
+      "timestamp": "2026-07-13T15:08:38.653Z",
+      "assignments": {
+        "sub_agent_strategy": "sub_agents"
+      }
+    }
+  ]
+}
